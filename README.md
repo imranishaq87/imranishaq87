@@ -1,19 +1,44 @@
 # Imran Ishaq
 
-Senior Mobile Engineer and Team Lead building Android and iOS apps with Kotlin, Kotlin Multiplatform and SwiftUI.
+**Senior Mobile Engineer & Team Lead** building Android and iOS applications with Kotlin, Kotlin Multiplatform and SwiftUI.
 
-I care about apps that stay easy to change: clear layer boundaries, predictable state (MVI), and tests that catch regressions before users do.
+I focus on building maintainable mobile applications through clear architecture, predictable state management (MVI), thoughtful engineering decisions and reliable automated testing.
 
-## Featured projects
+## 🚀 Currently Building
 
-**[KMP Clean Architecture Template](https://github.com/imranishaq87/kmp-clean-architecture-template)**: a Kotlin Multiplatform starter for Android and iOS. Shared Clean Architecture and MVI, Compose Multiplatform UI, plus a native SwiftUI screen driven by the same shared ViewModel. Architecture rules are enforced by tests, with Kotlin, XCTest and XCUITest suites. [v0.1.0](https://github.com/imranishaq87/kmp-clean-architecture-template/releases/tag/v0.1.0), usable as a GitHub template.
+Projects I'm actively developing and improving:
 
-**[PocketLedger](https://github.com/imranishaq87/pocketledger-android)**: an offline Android expense tracker in Kotlin and Jetpack Compose. Multi-module (domain, data, app), Room with migrations, exact integer money handling, monthly budgets and CSV export.
+**[Mobile Skills](https://github.com/imranishaq87/mobile-skills)**  
+Modular AI agent skills for mobile development, designed for Claude Code, Codex, Cursor and compatible coding agents.
 
-## Focus
+**KMP Native Commerce** · 🔒 Private repository  
+A Kotlin Multiplatform commerce application for Android and iOS, currently under active development.
 
-Kotlin · Kotlin Multiplatform · Compose Multiplatform · Jetpack Compose · Swift / SwiftUI · MVI · Clean Architecture · Koin · Room
+**[PocketLedger iOS](https://github.com/imranishaq87/pocketledger-ios)**  
+A native iOS expense tracker built with Swift and SwiftUI, developed as a separate native application.
 
-## Contact
+## ⭐ Selected Projects
+
+**[KMP Clean Architecture Template](https://github.com/imranishaq87/kmp-clean-architecture-template)**  
+A Kotlin Multiplatform starter for Android and iOS, featuring shared Clean Architecture and MVI, Compose Multiplatform UI, and native SwiftUI integration using a shared ViewModel. Includes architecture rules and Kotlin, XCTest and XCUITest coverage. [v0.1.0](https://github.com/imranishaq87/kmp-clean-architecture-template/releases/tag/v0.1.0).
+
+**[PocketLedger Android](https://github.com/imranishaq87/pocketledger-android)**  
+An offline-first Android expense tracker built with Kotlin and Jetpack Compose. Features multi-module architecture, Room persistence and migrations, exact integer money handling, monthly budgets and CSV export.
+
+**[Whisprly](https://github.com/imranishaq87/Whisprly)**  
+An Apple Watch and iOS project focused on transferring audio files from watch to app.
+
+## 🛠️ Technical Focus
+
+- **Languages:** Kotlin, Swift, Objective-C
+- **Multiplatform:** Kotlin Multiplatform, Compose Multiplatform
+- **Android:** Jetpack Compose, Android architecture
+- **iOS:** SwiftUI, UIKit
+- **Architecture:** Clean Architecture, MVI, MVVM
+- **Dependency Injection:** Koin
+- **Persistence:** Room
+- **Quality:** Unit testing, integration testing, UI testing, CI/CD
+
+## 📫 Contact
 
 [LinkedIn](https://www.linkedin.com/in/imran-ishaq-65aa8418/) · imranishaq87@gmail.com
